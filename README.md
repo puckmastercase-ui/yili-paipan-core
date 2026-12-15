@@ -131,6 +131,17 @@ The upstream ephemeris and an independent astronomical computation (`astronomy-e
 
 That number is the **difference between two models**, not the error of either. Both depend on long-term extrapolation of the Earth's rotation (ΔT), and neither is ground truth — so read it as "two independent computations agree to within about a minute". Confirmation against a published almanac or observatory table is still outstanding.
 
+## Reference Documentation & Calculator Disagreements
+
+Detailed engineering notes, prose rulebooks, and bilingual edge-case references backing this deterministic engine:
+
+- [Why two BaZi calculators disagree on the same birthday](https://www.yilibazi.com/en/baike/why-bazi-calculators-disagree.html) (Li Chun vs Lunar New Year, 12 *jie* instants, 23:00 Zi hour, true solar time)
+- [24 Solar Terms & 12 Jie boundaries](https://www.yilibazi.com/en/baike/solar-terms.html)
+- [Early-Zi vs Split-Zi vs Late-Zi (23:00–24:00 boundary)](https://www.yilibazi.com/en/baike/zi-hour.html)
+- [Verifiable calendar facts & 2,412-term ephemeris cross-check](https://www.yilibazi.com/en/facts.html) · [Methodology & limitations](https://www.yilibazi.com/en/method.html)
+- [繁體中文計算邊界與公開口徑](https://www.yilibazi.com/zh-tw/method.html)
+- [Companion open JSON/CSV lookup tables (`bazi-reference-tables`)](https://github.com/puckmastercase-ui/bazi-reference-tables)
+
 ## License
 
 MIT. Ephemeris data from [lunar-javascript](https://github.com/6tail/lunar-javascript) (MIT, © 6tail).
