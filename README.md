@@ -1,5 +1,7 @@
 # yilibazi-core
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-puckmastercase-ui-yili-paipan-core-e739a256/badge.svg)](https://www.tensorblock.co/mcp/servers/github-puckmastercase-ui-yili-paipan-core-e739a256)
+
 Deterministic Four Pillars (BaZi / 八字) core where **every boundary convention is written down and testable** — and where a convention that would change the answer produces an *alternative chart* instead of a silent guess.
 
 Zero network. Zero randomness. Zero AI. Same input → same chart, forever.
