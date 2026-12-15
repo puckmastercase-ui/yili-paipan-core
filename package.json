@@ -1,6 +1,7 @@
 {
   "name": "yilibazi-core",
-  "version": "0.2.0",
+  "version": "0.2.1",
+  "mcpName": "io.github.puckmastercase-ui/yilibazi-core",
   "description": "Deterministic Four Pillars (BaZi) core with every boundary convention disclosed — slot-midpoint granularity, exact solar terms, early-Zi day rollover, and an ambiguity report that shows the alternative chart when a convention would change the answer.",
   "keywords": [
     "bazi",
@@ -17,7 +18,7 @@
   ],
   "license": "MIT",
   "author": "Yili Paipan <https://www.yilibazi.com>",
-  "homepage": "https://www.yilibazi.com/method.html",
+  "homepage": "https://www.yilibazi.com/en/method.html",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/puckmastercase-ui/yili-paipan-core.git"
@@ -48,7 +49,8 @@
     "README.md",
     "LICENSE",
     "mcp/",
-    "SKILL.md"
+    "SKILL.md",
+    "server.json"
   ],
   "sideEffects": false,
   "engines": {

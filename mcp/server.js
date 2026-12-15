@@ -24,7 +24,7 @@ import {
 } from '../src/index.js'
 
 const SERVER_NAME = 'yilibazi-core'
-const SERVER_VERSION = '0.2.0'
+const SERVER_VERSION = '0.2.1'
 const SUPPORTED_PROTOCOLS = ['2025-06-18', '2025-03-26', '2024-11-05']
 
 // ── 工具定义 ────────────────────────────────────────────────────────────
