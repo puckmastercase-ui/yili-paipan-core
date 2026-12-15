@@ -1,0 +1,12 @@
+site_name: yilibazi-core Documentation
+site_description: Deterministic Chinese Four Pillars (BaZi) & 24 solar-term boundary library and MCP server documentation.
+site_url: https://yilibazi-core.readthedocs.io/en/latest/
+repo_url: https://github.com/puckmastercase-ui/yili-paipan-core
+repo_name: puckmastercase-ui/yili-paipan-core
+theme:
+  name: readthedocs
+nav:
+  - Overview: index.md
+  - Boundary Specification: boundaries.md
+  - MCP Server & Registry: mcp.md
+  - 繁體中文規則速查: zh-tw.md
