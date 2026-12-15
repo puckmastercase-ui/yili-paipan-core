@@ -1,8 +1,8 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.puckmastercase-ui/yilibazi-core",
   "title": "Yili BaZi Core (Deterministic Four Pillars & Solar Terms)",
-  "description": "Zero-dependency deterministic Chinese Four Pillars (BaZi) & 24 solar-term boundary calculator returning explicit ambiguity alternatives instead of guessing.",
+  "description": "Deterministic Chinese BaZi & 24 solar-term MCP server returning ambiguity alternatives cleanly.",
   "websiteUrl": "https://www.yilibazi.com/en/method.html",
   "repository": {
     "url": "https://github.com/puckmastercase-ui/yili-paipan-core",
