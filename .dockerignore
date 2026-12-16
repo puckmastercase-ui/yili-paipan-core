@@ -1,0 +1,12 @@
+.git
+.gitignore
+.mcpregistry_*
+.readthedocs.yaml
+mkdocs.yml
+docs
+test
+scripts
+types
+dist
+node_modules
+*.tgz
